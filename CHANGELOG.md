@@ -2,6 +2,34 @@
 
 All changes to the Microsoft-Analyzer-Suite will be documented in this file.  
 
+## [1.9.1] - 2026-11-30
+### Added
+- MFA-Analyzer: User Registration Details (*-UserRegistrationDetails.csv is located automatically)
+- MFA-Analyzer: MFA.xlsx (Worksheets: Authentication Methods, User Registration Details)
+- MFA-Analyzer: QR Code + PIN
+- MFA-Analyzer: Hardware OATH Token (MethodsRegistered: hardwareOneTimePasscode)
+- MFA-Analyzer: MethodsRegistered (Stats)
+- MFA-Analyzer: MethodsRegistered-PerMethod (Stats)
+- RiskyDetections-Analyzer: Support for *-RiskyEvents.csv (Microsoft-Extractor-Suite)
+- RiskyDetections-Analyzer: RiskEventType Color Coding (29 Risk Event Types)
+- RiskyDetections-Analyzer: RiskState and MITRE ATT&CK Alerts
+- Application-Blacklist: ConnectWise Cloud Management (7 Apps), rclone
+- UserAgent-Blacklist: DeviceRegistrationClient, Dsreg/, Microsoft.OData.Client/, Python-urllib/
+
+### Changed
+- MFA-Analyzer: XLSX output only
+- RiskyDetections-Analyzer: XLSX output only
+
+### Fixed
+- RiskyDetections-Analyzer: Timestamps (UTC) independent of the regional settings
+- RiskyDetections-Analyzer: IPinfo Enrichment for records w/o IP address
+- RiskyDetections-Analyzer: ASN-Blacklist Conditional Formatting (exact match)
+- MFA-Analyzer: Temporary Access Pass
+- ASN-Blacklist: AS2856, AS8100 removed / AS210558 added
+- Country-Blacklist: Indonesia
+- Config.json: IPinfo AccessToken (Placeholder)
+- Minor fixes and improvements
+
 ## [1.9.0] - 2026-07-06
 ### Added
 - OAuthPermissions-Analyzer: OAuthSentry Feed (OAuth Application Intelligence)
